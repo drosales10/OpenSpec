@@ -94,6 +94,26 @@ cd your-project
 openspec init
 ```
 
+### Running from this repository (local development)
+
+If you're running OpenSpec directly from this repo (without global install), use the local CLI entrypoint:
+
+```bash
+node bin/openspec.js --help
+node bin/openspec.js init
+node bin/openspec.js list
+node bin/openspec.js validate
+```
+
+Or use the development script:
+
+```bash
+pnpm run dev:cli -- --help
+pnpm run dev:cli -- init
+```
+
+Do not run `node openspec.js ...` from the repo root. That file does not exist.
+
 Now tell your AI: `/opsx:propose <what-you-want-to-build>`
 
 If you want the expanded workflow (`/opsx:new`, `/opsx:continue`, `/opsx:ff`, `/opsx:verify`, `/opsx:sync`, `/opsx:bulk-archive`, `/opsx:onboard`), select it with `openspec config profile` and apply with `openspec update`.
